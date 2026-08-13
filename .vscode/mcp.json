@@ -1,8 +1,14 @@
+
 {
   "servers": {
-    "local-streamable-http": {
+    "movies-sampling": {
       "type": "http",
       "url": "http://localhost:8000/mcp"
+    },
+    "movies-completions": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "/Users/akinsholaakinade/genai-mcp-build-custom-tools-python/server/advanced.py"]
     }
   }
 }
